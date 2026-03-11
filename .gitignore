@@ -1,0 +1,41 @@
+# Common Lisp
+*.fasl
+*.fas
+*.lib
+*.dx64fsl
+*.lx64fsl
+*.dx32fsl
+*.lx32fsl
+*.x86f
+*.sparcf
+*.dfsl
+*.pfsl
+*.d64fsl
+*.p64fsl
+*.abcl
+
+# SBCL
+*.core
+
+# Quicklisp (non includere nel repo)
+quicklisp/
+
+# Output generati
+*.pdf
+cv_*.txt
+cv_*.md
+about.md
+
+# File temporanei
+/tmp/
+*.tmp
+*~
+\#*\#
+
+# macOS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+*.swp

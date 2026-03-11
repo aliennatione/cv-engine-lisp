@@ -1,0 +1,102 @@
+/* styles/classic.css — Stile tipografico classico europeo */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+  font-size: 11pt;
+  color: #222;
+  background: #fff;
+  line-height: 1.6;
+}
+
+.cv-container {
+  max-width: 760px;
+  margin: 2em auto;
+  padding: 3em;
+}
+
+.cv-header {
+  text-align: left;
+  border-left: 4px solid #8b0000;
+  padding-left: 1em;
+  margin-bottom: 2em;
+}
+
+.cv-header h1 {
+  font-size: 2.2em;
+  font-weight: normal;
+  letter-spacing: 0.03em;
+  color: #8b0000;
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+  font-size: 0.9em;
+  color: #555;
+  margin-top: 0.5em;
+}
+
+.summary {
+  margin-top: 0.8em;
+  font-style: italic;
+  color: #444;
+  border-top: 1px solid #ddd;
+  padding-top: 0.6em;
+}
+
+section { margin-bottom: 2em; }
+
+h2 {
+  font-size: 1em;
+  font-variant: small-caps;
+  letter-spacing: 0.15em;
+  color: #8b0000;
+  border-bottom: 1px solid #8b0000;
+  padding-bottom: 0.2em;
+  margin-bottom: 0.9em;
+}
+
+.experience { margin-bottom: 1.4em; }
+
+.experience h3 {
+  font-size: 1em;
+  font-weight: bold;
+  color: #222;
+}
+
+.exp-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.88em;
+  color: #666;
+  font-style: italic;
+  margin: 0.15em 0 0.4em;
+}
+
+.experience ul {
+  list-style: none;
+  padding-left: 1em;
+  border-left: 2px solid #e8d5c4;
+}
+
+.experience li {
+  padding: 0.1em 0;
+  font-size: 0.93em;
+}
+
+.skill-item {
+  display: inline-flex;
+  gap: 0.4em;
+  margin-right: 1.5em;
+  margin-bottom: 0.3em;
+  font-size: 0.9em;
+}
+
+.skill-bar { font-family: monospace; color: #8b0000; }
+
+@media print {
+  .cv-container { padding: 1.5em; }
+}
